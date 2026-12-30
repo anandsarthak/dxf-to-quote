@@ -1,0 +1,14 @@
+sample,measurement,working,by_hand
+a_plate,Net area (mm²),300×200 − 4π·5²,59685.84
+a_plate,Outer perimeter (mm),2×(300+200),1000.00
+a_plate,Number of holes,4 of 10 mm,4
+a_plate,Hole cut length (mm),4π·10,125.66
+b_l_bracket,Net area (mm²),120×40 + 40×60 − 2π·4² − (20×10 + π·5²),6820.93
+b_l_bracket,Outer perimeter (mm),120+40+80+60+40+100,440.00
+b_l_bracket,Number of holes,2 of 8 mm,2
+b_l_bracket,Hole cut length (mm),2π·8,50.27
+b_l_bracket,Slot cut length (mm),2×20 + π·10,71.42
+c_flange,Net area (mm²),π·75² − 6π·6²,16992.87
+c_flange,Outer perimeter (mm),π·150,471.24
+c_flange,Number of holes,6 of 12 mm,6
+c_flange,Hole cut length (mm),6π·12,226.19
